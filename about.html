@@ -42,6 +42,24 @@ main h1,main h2,main h3{font-family:Georgia,"Times New Roman",serif!important;fo
 @media(prefers-reduced-motion:reduce){a,button{transition:none!important}}
 }
 </style>
+<style id="stk-header-refinement">
+@media screen {
+.topline {background:#102e2b!important; font-family:Arial,sans-serif!important;}
+.topline>div {flex-wrap:wrap; gap:8px 20px!important;}
+.topline a[href^="mailto:"] {display:inline-block!important;color:#fff!important;font:600 16px/1.5 Arial,sans-serif!important;letter-spacing:.015em!important;text-decoration:underline!important;text-underline-offset:4px;overflow-wrap:anywhere;}
+.site-header .brand {gap:14px!important;flex-shrink:0;}
+.site-header .brand img {width:86px!important;height:86px!important;object-fit:contain!important;border:0!important;border-radius:0!important;padding:0!important;background:white!important;}
+.site-header .brand strong {font:800 29px/1.15 Arial,sans-serif!important;letter-spacing:.045em!important;color:#103b35!important;}
+.site-header .brand small {display:flex!important;gap:5px; margin-top:7px;letter-spacing:.06em!important;font:700 11px/1.2 Arial,sans-serif!important;}
+.site-header .brand small span {display:inline-block;padding:5px 9px;border-radius:4px;background:#103b35;color:#fff;}
+.site-header .brand small span:nth-child(2){background:#b88d46;color:#102e2b;}
+.site-header .brand small span:nth-child(3){background:#23645d;color:#fff;}
+.site-header nav a[aria-current],.site-header nav a:hover {background:transparent!important;box-shadow:none!important;border-radius:0!important;color:#103b35!important;border-bottom:2px solid #b28b4d!important;}
+.site-header .header-call {background:transparent!important;color:#103b35!important;border:1px solid #103b35!important;box-shadow:none!important;}
+@media(max-width:760px){.topline>div{justify-content:center!important;gap:4px 14px!important;}.topline a[href^="mailto:"]{font-size:15px!important;}.site-header .brand{gap:8px!important;}.site-header .brand img{width:58px!important;height:58px!important;}.site-header .brand strong{font-size:21px!important;}.site-header .brand small{font-size:9px!important;gap:3px;margin-top:5px;}.site-header .brand small span{padding:4px 6px;}.site-header .menu-toggle{padding:8px!important;font-size:13px!important;}.site-header>div{gap:8px!important;}}
+@media(max-width:360px){.site-header .brand strong{font-size:18px!important;}.site-header .brand img{width:48px!important;height:48px!important;}.site-header .brand small span{padding:3px 4px;}}
+}
+</style>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <div style="font-family: Jost, system-ui, sans-serif; color: #182820; background: #F5F1E8; font-weight: 300">
@@ -49,7 +67,7 @@ main h1,main h2,main h3{font-family:Georgia,"Times New Roman",serif!important;fo
 <div class="topline"><div><a href="tel:+94777563630">Call +94 77 756 3630</a><a class="desktop-info" href="mailto:sysadmin@stkgroup.biz">sysadmin@stkgroup.biz</a><span class="desktop-info">Colombo, Sri Lanka · Since 2008</span></div></div>
 <header class="site-header" style="background: #182820">
 <div style="max-width: 1240px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a class="brand" href="index.html"><img alt="STK Group logo" src="images/stk-logo.png"/><span><strong>STK GROUP</strong><small>SEEK · TRUST · KNOW</small></span></a>
+<a class="brand" href="index.html"><img alt="STK Group logo" src="images/stk-logo.png"/><span><strong>STK GROUP</strong><small><span>SEEK</span><span>TRUST</span><span>KNOW</span></small></span></a>
 <button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" type="button">Menu ☰</button><nav aria-label="Main" id="site-nav" style="display: flex; flex-wrap: wrap; gap: 4px 36px; font-size: 13px; letter-spacing: 0.22em">
 <a href="index.html" style="text-decoration: none; padding: 12px 0; color: #d8d5c9; border-bottom: 1px solid transparent">HOME</a>
 <a aria-current="page" href="about.html" style="text-decoration: none; padding: 12px 0; color: #F5F1E8; border-bottom: 1px solid #b69a65">ABOUT US</a>
